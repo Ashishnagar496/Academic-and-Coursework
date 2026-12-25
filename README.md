@@ -1,6 +1,6 @@
 # Academic & Coursework
 
-Consolidated archive of web development labs, programming exercises, and software projects. Each directory preserves the original repository's full contents, README, and Git commit history.
+Consolidated archive of web development labs, programming exercises, and software projects. 
 
 ## Structure
 
