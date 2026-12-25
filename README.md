@@ -1,6 +1,6 @@
 # Academic & Coursework
 
-Consolidated archive of web development labs, programming exercises, and software projects. 
+Web development labs, programming exercises, and software projects.
 
 ## Structure
 
@@ -17,4 +17,4 @@ Consolidated archive of web development labs, programming exercises, and softwar
 
 ### Python
 - [`python/patterns`](python/patterns/) — Python pattern-printing exercises.
-- [`python/python-projects`](python/python-projects/) — Python mini-projects .
+- [`python/python-projects`](python/python-projects/) — Python mini-projects.
